@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProxiService | Admin Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div>
+                <h2>ProxiService</h2>
+                <small>ADMINISTRATION</small>
+            </div>
+        </div>
+
+        <div class="menu-label">MENU</div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html" >▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+
+        <div class="menu-label">BUSINESS</div>
+
+        <nav>
+            <a href="#subscriptions">◇ Subscriptions</a>
+            <a href="#advertising">▣ Advertising</a>
+        </nav>
+
+        <div class="menu-label">SYSTEM</div>
+
+        <nav>
+            <a href="#admins">♙ Admins & Roles</a>
+            <a href="#modifications">✎ Modifications</a>
+            <a href="#audit">◷ Audit Logs</a>
+            <a href="#notifications">♧ Notifications</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div>
+                <strong>Administrator</strong>
+                <small>Super Admin</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div>
+                <h2>Dashboard Overview</h2>
+                <p>Welcome back! Here's what's happening on ProxiService.</p>
+            </div>
+
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div>
+                        <strong>Oscar</strong>
+                        <small>Super Admin</small>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- OVERVIEW -->
+        <section id="overview">
+
+            <div class="section-heading">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Monitor your platform performance.</p>
+                </div>
+                <span class="date">Douala, Cameroon</span>
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Total Providers</span>
+                        <span class="stat-icon blue">♙</span>
+                    </div>
+                    <h2>248</h2>
+                    <small>Registered providers</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Pending Registrations</span>
+                        <span class="stat-icon orange">◷</span>
+                    </div>
+                    <h2>18</h2>
+                    <small>Waiting for approval</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Active Providers</span>
+                        <span class="stat-icon green">✓</span>
+                    </div>
+                    <h2>210</h2>
+                    <small>Published profiles</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Suspended Providers</span>
+                        <span class="stat-icon red">!</span>
+                    </div>
+                    <h2>20</h2>
+                    <small>Currently hidden</small>
+                </div>
+
+            </div>
+
+
+            <!-- SECOND ROW -->
+            <div class="stats-grid second-grid">
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Profile Views</span>
+                        <span class="stat-icon purple">◉</span>
+                    </div>
+                    <h2>12,450</h2>
+                    <small>Total profile visits</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Phone Clicks</span>
+                        <span class="stat-icon blue">☎</span>
+                    </div>
+                    <h2>3,820</h2>
+                    <small>Contact interactions</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Active Subscriptions</span>
+                        <span class="stat-icon green">◇</span>
+                    </div>
+                    <h2>45</h2>
+                    <small>Premium and Business</small>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-top">
+                        <span>Open Reports</span>
+                        <span class="stat-icon orange">⚑</span>
+                    </div>
+                    <h2>07</h2>
+                    <small>Need attention</small>
+                </div>
+
+            </div>
+
+
+            <!-- CONTENT GRID -->
+            <div class="content-grid">
+
+                <div class="panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Recent Registrations</h3>
+                            <p>Latest provider applications</p>
+                        </div>
+                        <a href="#registrations">View all</a>
+                    </div>
+
+                    <div class="table-container">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Provider</th>
+                                    <th>Category</th>
+                                    <th>Location</th>
+                                    <th>Status</th>
+                                </tr>
+                            </thead>
+
+                            <tbody>
+                                <tr>
+                                    <td>Oscar Plumbing</td>
+                                    <td>Plumbing</td>
+                                    <td>Bonamoussadi</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Perfect Cleaning</td>
+                                    <td>Cleaning</td>
+                                    <td>Akwa</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Smart Electric</td>
+                                    <td>Electrical</td>
+                                    <td>Makepe</td>
+                                    <td><span class="status approved">Approved</span></td>
+                                </tr>
+
+                                <tr>
+                                    <td>Quick Repairs</td>
+                                    <td>Repairs</td>
+                                    <td>Deido</td>
+                                    <td><span class="status pending">Pending</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+
+
+                <!-- QUICK SUMMARY -->
+                <div class="panel">
+                    <div class="panel-header">
+                        <div>
+                            <h3>Platform Summary</h3>
+                            <p>Current activity</p>
+                        </div>
+                    </div>
+
+                    <div class="summary-item">
+                        <div>
+                            <strong>Categories</strong>
+                            <small>Available service categories</small>
+                        </div>
+                        <b>16</b>
+                    </div>
+
+                    <div class="summary-item">
+                        <div>
+                            <strong>Neighbourhoods</strong>
+                            <small>Areas covered in Douala</small>
+                        </div>
+                        <b>25</b>
+                    </div>
+
+                    <div class="summary-item">
+                        <div>
+                            <strong>Active Advertisements</strong>
+                            <small>Currently running campaigns</small>
+                        </div>
+                        <b>04</b>
+                    </div>
+
+                    <div class="summary-item">
+                        <div>
+                            <strong>Modification Requests</strong>
+                            <small>Waiting for review</small>
+                        </div>
+                        <b>09</b>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 ProxiService. All rights reserved.</p>
+            <p>Admin Dashboard · Version 1.0</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,325 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registrations | ProxiService</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="registrations.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+    
+            <div class="logo">
+                <span class="logo-icon">P</span>
+                <div>
+                    <h2>ProxiService</h2>
+                    <small>ADMINISTRATION</small>
+                </div>
+            </div>
+    
+            <div class="menu-label">MENU</div>
+    
+            <nav>
+                <a href="index.html">▦ Dashboard</a>
+                <a href="providers.html" >♙ Providers</a>
+                <a href="registrations.html">✚ Registrations</a>
+                <a href="categories.html">▤ Categories</a>
+                <a href="locations.html">⌖ Locations</a>
+                <a href="reviews.html">☆ Reviews</a>
+                <a href="reports.html">⚑ Reports</a>
+            </nav>
+    
+            <div class="menu-label">BUSINESS</div>
+    
+            <nav>
+                <a href="subscriptions.html">◇ Subscriptions</a>
+                <a href="advertising.html">▣ Advertising</a>
+            </nav>
+    
+            <div class="menu-label">SYSTEM</div>
+    
+            <nav>
+                <a href="admins.html">♙ Admins & Roles</a>
+                <a href="modifications.html">✎ Modifications</a>
+                <a href="audit.html">◷ Audit Logs</a>
+                <a href="notifications.html">♧ Notifications</a>
+            </nav>
+    
+            <div class="sidebar-bottom">
+                <div class="admin-avatar">OS</div>
+                <div>
+                    <strong>Administrator</strong>
+                    <small>Super Admin</small>
+                </div>
+            </div>
+    
+        </aside>
+    
+    
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+    
+            <!-- TOPBAR -->
+            <header class="topbar">
+                <div>
+                    <h2>Providers Management</h2>
+                    <p>Manage and monitor all registered service providers.</p>
+                </div>
+    
+                <div class="top-actions">
+                    <span class="notification">♧</span>
+                    <div class="profile">
+                        <div class="admin-avatar">OS</div>
+                        <div>
+                            <strong>Oscar</strong>
+                            <small>Super Admin</small>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+        <!-- PAGE TITLE -->
+        <section class="registration-heading">
+            <div>
+                <h1>Provider Registrations</h1>
+                <p>Review new applications before they appear publicly on ProxiService.</p>
+            </div>
+
+            <button class="export-btn" type="button">↓ Export Requests</button>
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="registration-stats">
+
+            <div class="registration-stat">
+                <div class="stat-icon orange">◷</div>
+                <div>
+                    <p>Pending Requests</p>
+                    <h2>18</h2>
+                    <small>Awaiting verification</small>
+                </div>
+            </div>
+
+            <div class="registration-stat">
+                <div class="stat-icon green">✓</div>
+                <div>
+                    <p>Approved Today</p>
+                    <h2>06</h2>
+                    <small>Successfully validated</small>
+                </div>
+            </div>
+
+            <div class="registration-stat">
+                <div class="stat-icon red">✕</div>
+                <div>
+                    <p>Rejected Requests</p>
+                    <h2>04</h2>
+                    <small>Not approved</small>
+                </div>
+            </div>
+
+            <div class="registration-stat">
+                <div class="stat-icon blue">▤</div>
+                <div>
+                    <p>Total Applications</p>
+                    <h2>28</h2>
+                    <small>All submitted requests</small>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- REGISTRATION TABLE -->
+        <section class="registration-panel">
+
+            <div class="panel-heading">
+                <div>
+                    <h3>Recent Applications</h3>
+                    <p>Check provider information and application status.</p>
+                </div>
+
+                <span class="pending-label">18 Pending</span>
+            </div>
+
+
+            <!-- FILTERS -->
+            <div class="registration-filters">
+
+                <input type="search" placeholder="Search provider or phone number...">
+
+                <select>
+                    <option value="">All Categories</option>
+                    <option>Plumbing</option>
+                    <option>Cleaning</option>
+                    <option>Electrical</option>
+                    <option>Beauty</option>
+                    <option>Repairs</option>
+                </select>
+
+                <select>
+                    <option value="">All Locations</option>
+                    <option>Akwa</option>
+                    <option>Bonamoussadi</option>
+                    <option>Makepe</option>
+                    <option>Deido</option>
+                    <option>Bonapriso</option>
+                </select>
+
+                <select>
+                    <option value="">All Status</option>
+                    <option>Pending</option>
+                    <option>Approved</option>
+                    <option>Rejected</option>
+                </select>
+
+            </div>
+
+
+            <!-- TABLE -->
+            <div class="registration-table-container">
+
+                <table class="registration-table">
+
+                    <thead>
+                        <tr>
+                            <th>Provider</th>
+                            <th>Category</th>
+                            <th>Phone</th>
+                            <th>Location</th>
+                            <th>Date Submitted</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td data-label="Provider">
+                                <div class="provider-info">
+                                    <div class="provider-avatar purple">JM</div>
+                                    <div>
+                                        <strong>John Mechanical</strong>
+                                        <small>Individual</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td data-label="Category">Repairs</td>
+                            <td data-label="Phone">+237 690 111 001</td>
+                            <td data-label="Location">Akwa</td>
+                            <td data-label="Date">22 Dec 2026</td>
+                            <td data-label="Status"><span class="status pending">Pending</span></td>
+                            <td data-label="Action"><button class="view-btn" type="button">Review</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Provider">
+                                <div class="provider-info">
+                                    <div class="provider-avatar orange">SM</div>
+                                    <div>
+                                        <strong>Sarah Makeup</strong>
+                                        <small>Individual</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td data-label="Category">Beauty</td>
+                            <td data-label="Phone">+237 690 111 002</td>
+                            <td data-label="Location">Bonapriso</td>
+                            <td data-label="Date">21 Dec 2026</td>
+                            <td data-label="Status"><span class="status pending">Pending</span></td>
+                            <td data-label="Action"><button class="view-btn" type="button">Review</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Provider">
+                                <div class="provider-info">
+                                    <div class="provider-avatar green">PE</div>
+                                    <div>
+                                        <strong>Paul Electric</strong>
+                                        <small>Business</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td data-label="Category">Electrical</td>
+                            <td data-label="Phone">+237 690 111 003</td>
+                            <td data-label="Location">Makepe</td>
+                            <td data-label="Date">20 Dec 2026</td>
+                            <td data-label="Status"><span class="status approved">Approved</span></td>
+                            <td data-label="Action"><button class="view-btn" type="button">Review</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Provider">
+                                <div class="provider-info">
+                                    <div class="provider-avatar blue">FC</div>
+                                    <div>
+                                        <strong>Fast Cleaning</strong>
+                                        <small>Business</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td data-label="Category">Cleaning</td>
+                            <td data-label="Phone">+237 690 111 004</td>
+                            <td data-label="Location">Deido</td>
+                            <td data-label="Date">19 Dec 2026</td>
+                            <td data-label="Status"><span class="status rejected">Rejected</span></td>
+                            <td data-label="Action"><button class="view-btn" type="button">Review</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Provider">
+                                <div class="provider-info">
+                                    <div class="provider-avatar pink">MP</div>
+                                    <div>
+                                        <strong>Michael Plumbing</strong>
+                                        <small>Individual</small>
+                                    </div>
+                                </div>
+                            </td>
+                            <td data-label="Category">Plumbing</td>
+                            <td data-label="Phone">+237 690 111 005</td>
+                            <td data-label="Location">Bonamoussadi</td>
+                            <td data-label="Date">18 Dec 2026</td>
+                            <td data-label="Status"><span class="status pending">Pending</span></td>
+                            <td data-label="Action"><button class="view-btn" type="button">Review</button></td>
+                        </tr>
+
+                    </tbody>
+                </table>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+            <div class="registration-pagination">
+                <p>Showing 1–5 of 28 applications</p>
+
+                <div>
+                    <button type="button">Previous</button>
+                    <button class="current-page" type="button">1</button>
+                    <button type="button">2</button>
+                    <button type="button">3</button>
+                    <button type="button">Next</button>
+                </div>
+            </div>
+
+        </section>
+
+        <footer class="registration-footer">
+            © 2026 ProxiService. All rights reserved.
+        </footer>
+
+    </main>
+</div>
+
+</body>
+</html>

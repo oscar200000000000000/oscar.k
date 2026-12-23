@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modifications | ProxiService</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="system.css">
+</head>
+<body>
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div><h2>ProxiService</h2><small>ADMINISTRATION</small></div>
+        </div>
+        <div class="menu-label">MENU</div>
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html">▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+        <div class="menu-label">BUSINESS</div>
+        <nav>
+            <a href="subscriptions.html">◇ Subscriptions</a>
+            <a href="advertising.html">▣ Advertising</a>
+        </nav>
+        <div class="menu-label">SYSTEM</div>
+        <nav>
+            <a href="admins.html">♙ Admins & Roles</a>
+            <a href="modifications.html" class="active">✎ Modifications</a>
+            <a href="audit.html">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div><strong>Administrator</strong><small>Super Admin</small></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h2>Modification Requests</h2>
+                <p>Review and approve provider profile changes.</p>
+            </div>
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div><strong>Oscar</strong><small>Super Admin</small></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="system-page">
+
+            <div class="page-heading">
+                <div>
+                    <h1>Provider Modifications</h1>
+                    <p>Manage requests to update registered provider profiles.</p>
+                </div>
+            </div>
+
+            <div class="system-stats">
+                <div class="system-stat"><p>Total Requests</p><h2>42</h2><small>All requests</small></div>
+                <div class="system-stat"><p>Pending</p><h2>12</h2><small>Awaiting review</small></div>
+                <div class="system-stat"><p>Approved</p><h2>25</h2><small>Changes accepted</small></div>
+                <div class="system-stat"><p>Rejected</p><h2>05</h2><small>Changes declined</small></div>
+            </div>
+
+            <div class="system-section">
+                <div class="section-heading">
+                    <div>
+                        <h3>Modification Requests</h3>
+                        <p>Check submitted information before approving changes.</p>
+                    </div>
+                    <span class="count-label">42 Requests</span>
+                </div>
+
+                <div class="system-filters">
+                    <input type="search" placeholder="Search provider or request ID...">
+                    <select>
+                        <option>All Change Types</option>
+                        <option>Business Name</option>
+                        <option>Phone Number</option>
+                        <option>Address</option>
+                        <option>Category</option>
+                        <option>Description</option>
+                        <option>Business Photos</option>
+                    </select>
+                    <select>
+                        <option>All Status</option>
+                        <option>Pending</option>
+                        <option>Approved</option>
+                        <option>Rejected</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table class="system-table">
+                        <thead>
+                            <tr>
+                                <th>Request ID</th>
+                                <th>Provider</th>
+                                <th>Change Type</th>
+                                <th>Submitted</th>
+                                <th>Requested By</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Request ID"><strong class="request-id">#MOD-001</strong></td>
+                                <td data-label="Provider">Oscar Plumbing</td>
+                                <td data-label="Change Type">Phone Number</td>
+                                <td data-label="Submitted">22 Dec 2026</td>
+                                <td data-label="Requested By">Provider</td>
+                                <td data-label="Status"><span class="status pending">Pending</span></td>
+                                <td data-label="Action"><button class="table-action">Review</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Request ID"><strong class="request-id">#MOD-002</strong></td>
+                                <td data-label="Provider">Perfect Cleaning</td>
+                                <td data-label="Change Type">Business Address</td>
+                                <td data-label="Submitted">21 Dec 2026</td>
+                                <td data-label="Requested By">Provider</td>
+                                <td data-label="Status"><span class="status pending">Pending</span></td>
+                                <td data-label="Action"><button class="table-action">Review</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Request ID"><strong class="request-id">#MOD-003</strong></td>
+                                <td data-label="Provider">Smart Electric</td>
+                                <td data-label="Change Type">Description</td>
+                                <td data-label="Submitted">19 Dec 2026</td>
+                                <td data-label="Requested By">Provider</td>
+                                <td data-label="Status"><span class="status active">Approved</span></td>
+                                <td data-label="Action"><button class="table-action">View</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Request ID"><strong class="request-id">#MOD-004</strong></td>
+                                <td data-label="Provider">Beauty Makeup Studio</td>
+                                <td data-label="Change Type">Business Name</td>
+                                <td data-label="Submitted">18 Dec 2026</td>
+                                <td data-label="Requested By">Provider</td>
+                                <td data-label="Status"><span class="status inactive">Rejected</span></td>
+                                <td data-label="Action"><button class="table-action">View</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Request ID"><strong class="request-id">#MOD-005</strong></td>
+                                <td data-label="Provider">Auto Tech Cameroon</td>
+                                <td data-label="Change Type">Business Photos</td>
+                                <td data-label="Submitted">17 Dec 2026</td>
+                                <td data-label="Requested By">Provider</td>
+                                <td data-label="Status"><span class="status pending">Pending</span></td>
+                                <td data-label="Action"><button class="table-action">Review</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="system-section">
+                <div class="section-heading">
+                    <div>
+                        <h3>Review Guidelines</h3>
+                        <p>Important checks before approving profile changes.</p>
+                    </div>
+                </div>
+
+                <div class="roles-grid">
+                    <div class="role-card">
+                        <h3>Verify Information</h3>
+                        <p>Check new phone numbers, addresses and business details before approval.</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Compare Changes</h3>
+                        <p>Review the previous profile information against the requested new information.</p>
+                    </div>
+                    <div class="role-card">
+                        <h3>Record Decisions</h3>
+                        <p>Save the administrator, decision date and reason for every approval or rejection.</p>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</div>
+</body>
+</html>

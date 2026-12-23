@@ -1,0 +1,304 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subscriptions | ProxiService</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="subscriptions.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div><h2>ProxiService</h2><small>ADMINISTRATION</small></div>
+        </div>
+
+        <div class="menu-label">MENU</div>
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html">▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+
+        <div class="menu-label">BUSINESS</div>
+        <nav>
+            <a href="subscriptions.html" class="active">◇ Subscriptions</a>
+            <a href="advertising.html">▣ Advertising</a>
+        </nav>
+
+        <div class="menu-label">SYSTEM</div>
+        <nav>
+            <a href="admins.html">♙ Admins & Roles</a>
+            <a href="modifications.html">✎ Modifications</a>
+            <a href="audit.html">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div><strong>Administrator</strong><small>Super Admin</small></div>
+        </div>
+    </aside>
+
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Subscriptions Management</h2>
+                <p>Manage provider plans, payments and subscription periods.</p>
+            </div>
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div><strong>Oscar</strong><small>Super Admin</small></div>
+                </div>
+            </div>
+        </header>
+
+
+        <section class="subscriptions-page">
+
+            <div class="page-heading">
+                <div>
+                    <h1>Subscriptions</h1>
+                    <p>Manage provider subscription plans and payment records.</p>
+                </div>
+                <button class="primary-btn">+ Add Subscription</button>
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="subscription-stats">
+
+                <div class="subscription-stat">
+                    <div class="subscription-icon green">◇</div>
+                    <div><p>Active Subscriptions</p><h2>45</h2><small>Currently active plans</small></div>
+                </div>
+
+                <div class="subscription-stat">
+                    <div class="subscription-icon orange">◷</div>
+                    <div><p>Expiring Soon</p><h2>08</h2><small>Within the next 30 days</small></div>
+                </div>
+
+                <div class="subscription-stat">
+                    <div class="subscription-icon red">!</div>
+                    <div><p>Expired</p><h2>12</h2><small>Require follow-up</small></div>
+                </div>
+
+                <div class="subscription-stat">
+                    <div class="subscription-icon purple">FCFA</div>
+                    <div><p>Monthly Revenue</p><h2>850K</h2><small>Illustrative amount</small></div>
+                </div>
+
+            </div>
+
+
+            <!-- PLAN CARDS -->
+            <div class="plans-heading">
+                <div>
+                    <h3>Available Plans</h3>
+                    <p>Subscription packages offered to service providers.</p>
+                </div>
+            </div>
+
+            <div class="plan-grid">
+
+                <div class="plan-card">
+                    <div class="plan-top">
+                        <span class="plan-label standard-label">STANDARD</span>
+                        <span class="plan-status">Available</span>
+                    </div>
+                    <h2>Standard</h2>
+                    <p class="plan-description">Basic visibility for service providers.</p>
+                    <div class="plan-price">Free <small>/ plan</small></div>
+                    <ul>
+                        <li>Basic provider profile</li>
+                        <li>Phone and WhatsApp contact</li>
+                        <li>Standard search visibility</li>
+                    </ul>
+                    <button class="plan-btn">Manage Plan</button>
+                </div>
+
+                <div class="plan-card featured-plan">
+                    <div class="plan-top">
+                        <span class="plan-label premium-label">PREMIUM</span>
+                        <span class="plan-status">Available</span>
+                    </div>
+                    <h2>Premium</h2>
+                    <p class="plan-description">More visibility and profile promotion.</p>
+                    <div class="plan-price">Custom <small>/ pricing</small></div>
+                    <ul>
+                        <li>Enhanced provider profile</li>
+                        <li>Priority search visibility</li>
+                        <li>Premium profile badge</li>
+                        <li>Promotional opportunities</li>
+                    </ul>
+                    <button class="plan-btn featured-btn">Manage Plan</button>
+                </div>
+
+                <div class="plan-card">
+                    <div class="plan-top">
+                        <span class="plan-label business-label">BUSINESS</span>
+                        <span class="plan-status">Available</span>
+                    </div>
+                    <h2>Business</h2>
+                    <p class="plan-description">Advanced visibility for growing businesses.</p>
+                    <div class="plan-price">Custom <small>/ pricing</small></div>
+                    <ul>
+                        <li>Business profile presentation</li>
+                        <li>Priority visibility</li>
+                        <li>Business badge</li>
+                        <li>Advertising opportunities</li>
+                    </ul>
+                    <button class="plan-btn">Manage Plan</button>
+                </div>
+
+            </div>
+
+
+            <!-- SUBSCRIPTION TABLE -->
+            <div class="subscriptions-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Provider Subscriptions</h3>
+                        <p>Track plans, payment records and expiry dates.</p>
+                    </div>
+                    <span class="total-label">45 Active</span>
+                </div>
+
+                <div class="subscription-filters">
+                    <input type="search" placeholder="Search provider...">
+
+                    <select>
+                        <option>All Plans</option>
+                        <option>Standard</option>
+                        <option>Premium</option>
+                        <option>Business</option>
+                    </select>
+
+                    <select>
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Expiring Soon</option>
+                        <option>Expired</option>
+                    </select>
+
+                    <select>
+                        <option>All Payment Methods</option>
+                        <option>MTN Mobile Money</option>
+                        <option>Orange Money</option>
+                        <option>Cash</option>
+                        <option>Bank Transfer</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table class="subscriptions-table">
+                        <thead>
+                            <tr>
+                                <th>Provider</th>
+                                <th>Plan</th>
+                                <th>Amount</th>
+                                <th>Payment Method</th>
+                                <th>Start Date</th>
+                                <th>Expiry Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td data-label="Provider"><strong>Oscar Plumbing</strong></td>
+                                <td data-label="Plan"><span class="plan-tag premium-tag">Premium</span></td>
+                                <td data-label="Amount">50,000 FCFA</td>
+                                <td data-label="Payment">MTN MoMo</td>
+                                <td data-label="Start">01 Dec 2026</td>
+                                <td data-label="Expiry">01 Jan 2027</td>
+                                <td data-label="Status"><span class="sub-status active-status">Active</span></td>
+                                <td data-label="Action"><button class="table-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Provider"><strong>Perfect Cleaning</strong></td>
+                                <td data-label="Plan"><span class="plan-tag business-tag">Business</span></td>
+                                <td data-label="Amount">100,000 FCFA</td>
+                                <td data-label="Payment">Orange Money</td>
+                                <td data-label="Start">05 Dec 2026</td>
+                                <td data-label="Expiry">05 Jan 2027</td>
+                                <td data-label="Status"><span class="sub-status active-status">Active</span></td>
+                                <td data-label="Action"><button class="table-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Provider"><strong>Smart Electric</strong></td>
+                                <td data-label="Plan"><span class="plan-tag premium-tag">Premium</span></td>
+                                <td data-label="Amount">50,000 FCFA</td>
+                                <td data-label="Payment">Cash</td>
+                                <td data-label="Start">15 Nov 2026</td>
+                                <td data-label="Expiry">25 Dec 2026</td>
+                                <td data-label="Status"><span class="sub-status expiring-status">Expiring Soon</span></td>
+                                <td data-label="Action"><button class="table-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Provider"><strong>Quick Repairs</strong></td>
+                                <td data-label="Plan"><span class="plan-tag premium-tag">Premium</span></td>
+                                <td data-label="Amount">50,000 FCFA</td>
+                                <td data-label="Payment">Bank Transfer</td>
+                                <td data-label="Start">01 Oct 2026</td>
+                                <td data-label="Expiry">01 Nov 2026</td>
+                                <td data-label="Status"><span class="sub-status expired-status">Expired</span></td>
+                                <td data-label="Action"><button class="table-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Provider"><strong>Auto Tech Cameroon</strong></td>
+                                <td data-label="Plan"><span class="plan-tag business-tag">Business</span></td>
+                                <td data-label="Amount">100,000 FCFA</td>
+                                <td data-label="Payment">MTN MoMo</td>
+                                <td data-label="Start">10 Dec 2026</td>
+                                <td data-label="Expiry">10 Jan 2027</td>
+                                <td data-label="Status"><span class="sub-status active-status">Active</span></td>
+                                <td data-label="Action"><button class="table-btn">View</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="pagination">
+                    <p>Showing 1–5 of 45 subscriptions</p>
+                    <div class="pagination-buttons">
+                        <button disabled>Previous</button>
+                        <button class="current-page">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <button>Next</button>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="payment-note">
+                <strong>Manual payment management</strong>
+                <p>Record payment details only after the payment has been verified. Keep the payment reference, amount, date and administrator responsible for the verification.</p>
+            </div>
+
+        </section>
+    </main>
+</div>
+
+</body>
+</html>

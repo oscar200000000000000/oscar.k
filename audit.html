@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Audit Logs | ProxiService</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="system.css">
+</head>
+<body>
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div><h2>ProxiService</h2><small>ADMINISTRATION</small></div>
+        </div>
+        <div class="menu-label">MENU</div>
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html">▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+        <div class="menu-label">BUSINESS</div>
+        <nav>
+            <a href="subscriptions.html">◇ Subscriptions</a>
+            <a href="advertising.html">▣ Advertising</a>
+        </nav>
+        <div class="menu-label">SYSTEM</div>
+        <nav>
+            <a href="admins.html">♙ Admins & Roles</a>
+            <a href="modifications.html">✎ Modifications</a>
+            <a href="audit.html" class="active">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div><strong>Administrator</strong><small>Super Admin</small></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <div>
+                <h2>Audit Logs</h2>
+                <p>Track administrator activities and important system changes.</p>
+            </div>
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div><strong>Oscar</strong><small>Super Admin</small></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="system-page">
+
+            <div class="page-heading">
+                <div>
+                    <h1>System Activity Logs</h1>
+                    <p>Monitor actions performed across the administration panel.</p>
+                </div>
+                <button class="primary-btn">↓ Export Logs</button>
+            </div>
+
+            <div class="system-stats">
+                <div class="system-stat"><p>Total Activities</p><h2>2,486</h2><small>Recorded events</small></div>
+                <div class="system-stat"><p>Today's Activities</p><h2>48</h2><small>Current day</small></div>
+                <div class="system-stat"><p>Admin Logins</p><h2>16</h2><small>Today's login events</small></div>
+                <div class="system-stat"><p>Security Events</p><h2>03</h2><small>Require attention</small></div>
+            </div>
+
+            <div class="system-section">
+                <div class="section-heading">
+                    <div>
+                        <h3>Activity History</h3>
+                        <p>Review the history of administrative actions.</p>
+                    </div>
+                    <span class="count-label">2,486 Events</span>
+                </div>
+
+                <div class="system-filters">
+                    <input type="search" placeholder="Search administrator or activity...">
+                    <select>
+                        <option>All Activity Types</option>
+                        <option>Login</option>
+                        <option>Provider Management</option>
+                        <option>Registration</option>
+                        <option>Subscription</option>
+                        <option>Modification</option>
+                        <option>Security</option>
+                    </select>
+                    <select>
+                        <option>All Administrators</option>
+                        <option>Oscar</option>
+                        <option>Jean Paul</option>
+                        <option>Sarah</option>
+                        <option>Michael</option>
+                    </select>
+                    <input type="date" aria-label="Filter by date">
+                </div>
+
+                <div class="table-container">
+                    <table class="system-table">
+                        <thead>
+                            <tr>
+                                <th>Date & Time</th>
+                                <th>Administrator</th>
+                                <th>Activity</th>
+                                <th>Module</th>
+                                <th>Target</th>
+                                <th>IP Address</th>
+                                <th>Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Date & Time">22 Dec 2026, 09:30</td>
+                                <td data-label="Administrator">Oscar</td>
+                                <td data-label="Activity">Approved registration</td>
+                                <td data-label="Module">Registrations</td>
+                                <td data-label="Target">REG-001</td>
+                                <td data-label="IP Address">192.0.2.10</td>
+                                <td data-label="Result"><span class="status active">Success</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Date & Time">22 Dec 2026, 09:15</td>
+                                <td data-label="Administrator">Jean Paul</td>
+                                <td data-label="Activity">Updated provider profile</td>
+                                <td data-label="Module">Providers</td>
+                                <td data-label="Target">PRV-025</td>
+                                <td data-label="IP Address">192.0.2.11</td>
+                                <td data-label="Result"><span class="status active">Success</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Date & Time">22 Dec 2026, 08:45</td>
+                                <td data-label="Administrator">Sarah</td>
+                                <td data-label="Activity">Recorded payment</td>
+                                <td data-label="Module">Subscriptions</td>
+                                <td data-label="Target">SUB-012</td>
+                                <td data-label="IP Address">192.0.2.12</td>
+                                <td data-label="Result"><span class="status active">Success</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Date & Time">22 Dec 2026, 08:30</td>
+                                <td data-label="Administrator">Michael</td>
+                                <td data-label="Activity">Login attempt</td>
+                                <td data-label="Module">Authentication</td>
+                                <td data-label="Target">Admin Account</td>
+                                <td data-label="IP Address">192.0.2.13</td>
+                                <td data-label="Result"><span class="status inactive">Failed</span></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Date & Time">21 Dec 2026, 16:20</td>
+                                <td data-label="Administrator">Oscar</td>
+                                <td data-label="Activity">Suspended provider</td>
+                                <td data-label="Module">Providers</td>
+                                <td data-label="Target">PRV-018</td>
+                                <td data-label="IP Address">192.0.2.10</td>
+                                <td data-label="Result"><span class="status active">Success</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="audit-note">
+                    <strong>Security reminder</strong>
+                    <p>Audit logs should be stored on the server, protected from unauthorized modification and retained according to your platform's data-retention policy.</p>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</div>
+</body>
+</html>

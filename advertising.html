@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advertising | ProxiService</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="advertising.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div>
+                <h2>ProxiService</h2>
+                <small>ADMINISTRATION</small>
+            </div>
+        </div>
+
+        <div class="menu-label">MENU</div>
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html">▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+
+        <div class="menu-label">BUSINESS</div>
+        <nav>
+            <a href="subscriptions.html">◇ Subscriptions</a>
+            <a href="advertising.html" class="active">▣ Advertising</a>
+        </nav>
+
+        <div class="menu-label">SYSTEM</div>
+        <nav>
+            <a href="admins.html">♙ Admins & Roles</a>
+            <a href="modifications.html">✎ Modifications</a>
+            <a href="audit.html">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div>
+                <strong>Administrator</strong>
+                <small>Super Admin</small>
+            </div>
+        </div>
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Advertising Management</h2>
+                <p>Manage promotional campaigns and advertising placements.</p>
+            </div>
+
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div>
+                        <strong>Oscar</strong>
+                        <small>Super Admin</small>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <section class="advertising-page">
+
+            <div class="page-heading">
+                <div>
+                    <h1>Advertising Campaigns</h1>
+                    <p>Create, monitor and manage promotional advertisements.</p>
+                </div>
+
+                <button class="primary-btn">+ Create Campaign</button>
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="advertising-stats">
+
+                <div class="advertising-stat">
+                    <div class="ad-icon green">▣</div>
+                    <div>
+                        <p>Total Campaigns</p>
+                        <h2>32</h2>
+                        <small>All advertising campaigns</small>
+                    </div>
+                </div>
+
+                <div class="advertising-stat">
+                    <div class="ad-icon blue">✓</div>
+                    <div>
+                        <p>Active Campaigns</p>
+                        <h2>12</h2>
+                        <small>Currently running</small>
+                    </div>
+                </div>
+
+                <div class="advertising-stat">
+                    <div class="ad-icon orange">◷</div>
+                    <div>
+                        <p>Pending Approval</p>
+                        <h2>05</h2>
+                        <small>Waiting for admin review</small>
+                    </div>
+                </div>
+
+                <div class="advertising-stat">
+                    <div class="ad-icon purple">FC</div>
+                    <div>
+                        <p>Advertising Revenue</p>
+                        <h2>420,000</h2>
+                        <small>Illustrative FCFA total</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- AD PLACEMENTS -->
+            <div class="placements-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Advertising Placements</h3>
+                        <p>Available spaces for promotional content on ProxiService.</p>
+                    </div>
+                </div>
+
+                <div class="placements-grid">
+
+                    <div class="placement-card">
+                        <div class="placement-preview homepage-preview">
+                            <span>ADVERTISEMENT</span>
+                            <h2>Homepage Banner</h2>
+                            <p>Promote your business to visitors.</p>
+                        </div>
+                        <div class="placement-info">
+                            <h4>Homepage Banner</h4>
+                            <p>Large promotional banner on the homepage.</p>
+                            <span class="placement-tag">High Visibility</span>
+                        </div>
+                    </div>
+
+                    <div class="placement-card">
+                        <div class="placement-preview search-preview">
+                            <span>SPONSORED</span>
+                            <h2>Search Results</h2>
+                            <p>Appear among relevant provider listings.</p>
+                        </div>
+                        <div class="placement-info">
+                            <h4>Search Results Placement</h4>
+                            <p>Promotional position within search results.</p>
+                            <span class="placement-tag">Targeted Visibility</span>
+                        </div>
+                    </div>
+
+                    <div class="placement-card">
+                        <div class="placement-preview category-preview">
+                            <span>FEATURED</span>
+                            <h2>Category Banner</h2>
+                            <p>Reach customers browsing a category.</p>
+                        </div>
+                        <div class="placement-info">
+                            <h4>Category Promotion</h4>
+                            <p>Advertising space on category pages.</p>
+                            <span class="placement-tag">Category Based</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CAMPAIGN MANAGEMENT -->
+            <div class="campaigns-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>All Campaigns</h3>
+                        <p>Track campaign owners, placements and performance.</p>
+                    </div>
+
+                    <span class="campaign-count">32 Campaigns</span>
+                </div>
+
+
+                <!-- FILTERS -->
+                <div class="campaign-filters">
+
+                    <input type="search" placeholder="Search campaign or advertiser...">
+
+                    <select>
+                        <option>All Placements</option>
+                        <option>Homepage Banner</option>
+                        <option>Search Results</option>
+                        <option>Category Promotion</option>
+                    </select>
+
+                    <select>
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Pending</option>
+                        <option>Completed</option>
+                        <option>Rejected</option>
+                    </select>
+
+                </div>
+
+
+                <!-- TABLE -->
+                <div class="table-container">
+
+                    <table class="campaign-table">
+
+                        <thead>
+                            <tr>
+                                <th>Campaign</th>
+                                <th>Advertiser</th>
+                                <th>Placement</th>
+                                <th>Budget</th>
+                                <th>Start Date</th>
+                                <th>End Date</th>
+                                <th>Performance</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td data-label="Campaign">
+                                    <strong>December Home Services</strong>
+                                    <small class="campaign-id">#AD-001</small>
+                                </td>
+                                <td data-label="Advertiser">Oscar Plumbing</td>
+                                <td data-label="Placement">Homepage Banner</td>
+                                <td data-label="Budget">100,000 FCFA</td>
+                                <td data-label="Start Date">01 Dec 2026</td>
+                                <td data-label="End Date">31 Dec 2026</td>
+                                <td data-label="Performance">4,250 views</td>
+                                <td data-label="Status"><span class="campaign-status active">Active</span></td>
+                                <td data-label="Action"><button class="view-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Campaign">
+                                    <strong>Cleaning Promotion</strong>
+                                    <small class="campaign-id">#AD-002</small>
+                                </td>
+                                <td data-label="Advertiser">Perfect Cleaning</td>
+                                <td data-label="Placement">Search Results</td>
+                                <td data-label="Budget">60,000 FCFA</td>
+                                <td data-label="Start Date">10 Dec 2026</td>
+                                <td data-label="End Date">10 Jan 2027</td>
+                                <td data-label="Performance">2,180 views</td>
+                                <td data-label="Status"><span class="campaign-status active">Active</span></td>
+                                <td data-label="Action"><button class="view-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Campaign">
+                                    <strong>Beauty Business Ads</strong>
+                                    <small class="campaign-id">#AD-003</small>
+                                </td>
+                                <td data-label="Advertiser">Beauty Makeup Studio</td>
+                                <td data-label="Placement">Category Promotion</td>
+                                <td data-label="Budget">45,000 FCFA</td>
+                                <td data-label="Start Date">22 Dec 2026</td>
+                                <td data-label="End Date">22 Jan 2027</td>
+                                <td data-label="Performance">Not started</td>
+                                <td data-label="Status"><span class="campaign-status pending">Pending</span></td>
+                                <td data-label="Action"><button class="view-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Campaign">
+                                    <strong>Electrical Services Ad</strong>
+                                    <small class="campaign-id">#AD-004</small>
+                                </td>
+                                <td data-label="Advertiser">Smart Electric</td>
+                                <td data-label="Placement">Homepage Banner</td>
+                                <td data-label="Budget">80,000 FCFA</td>
+                                <td data-label="Start Date">01 Nov 2026</td>
+                                <td data-label="End Date">30 Nov 2026</td>
+                                <td data-label="Performance">3,700 views</td>
+                                <td data-label="Status"><span class="campaign-status completed">Completed</span></td>
+                                <td data-label="Action"><button class="view-btn">View</button></td>
+                            </tr>
+
+                            <tr>
+                                <td data-label="Campaign">
+                                    <strong>Auto Repair Promotion</strong>
+                                    <small class="campaign-id">#AD-005</small>
+                                </td>
+                                <td data-label="Advertiser">Auto Tech Cameroon</td>
+                                <td data-label="Placement">Search Results</td>
+                                <td data-label="Budget">35,000 FCFA</td>
+                                <td data-label="Start Date">15 Dec 2026</td>
+                                <td data-label="End Date">15 Jan 2027</td>
+                                <td data-label="Performance">Not started</td>
+                                <td data-label="Status"><span class="campaign-status rejected">Rejected</span></td>
+                                <td data-label="Action"><button class="view-btn">View</button></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- PAGINATION -->
+                <div class="pagination">
+                    <p>Showing 1–5 of 32 campaigns</p>
+
+                    <div class="pagination-buttons">
+                        <button disabled>Previous</button>
+                        <button class="current-page">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <button>Next</button>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- ADVERTISING GUIDELINES -->
+            <div class="advertising-note">
+                <strong>Advertising policy:</strong>
+                Review advertiser information and promotional content before approval.
+                Confirm payment manually before activating paid campaigns.
+                Reject misleading, prohibited or inappropriate advertisements.
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>

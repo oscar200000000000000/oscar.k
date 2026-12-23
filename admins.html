@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admins & Roles | ProxiService</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="system.css">
+</head>
+<body>
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div><h2>ProxiService</h2><small>ADMINISTRATION</small></div>
+        </div>
+
+        <div class="menu-label">MENU</div>
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html">▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+
+        <div class="menu-label">BUSINESS</div>
+        <nav>
+            <a href="subscriptions.html">◇ Subscriptions</a>
+            <a href="advertising.html">▣ Advertising</a>
+        </nav>
+
+        <div class="menu-label">SYSTEM</div>
+        <nav>
+            <a href="admins.html" class="active">♙ Admins & Roles</a>
+            <a href="modifications.html">✎ Modifications</a>
+            <a href="audit.html">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div><strong>Administrator</strong><small>Super Admin</small></div>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h2>Admins & Roles</h2>
+                <p>Manage platform administrators and access permissions.</p>
+            </div>
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div><strong>Oscar</strong><small>Super Admin</small></div>
+                </div>
+            </div>
+        </header>
+
+        <section class="system-page">
+
+            <div class="page-heading">
+                <div>
+                    <h1>Administrators</h1>
+                    <p>Manage staff accounts, roles and platform access.</p>
+                </div>
+                <button class="primary-btn">+ Add Administrator</button>
+            </div>
+
+            <div class="system-stats">
+                <div class="system-stat">
+                    <p>Total Administrators</p><h2>08</h2>
+                    <small>All staff accounts</small>
+                </div>
+                <div class="system-stat">
+                    <p>Active Accounts</p><h2>06</h2>
+                    <small>Currently enabled</small>
+                </div>
+                <div class="system-stat">
+                    <p>Super Admins</p><h2>01</h2>
+                    <small>Full platform access</small>
+                </div>
+                <div class="system-stat">
+                    <p>Pending Invitations</p><h2>02</h2>
+                    <small>Awaiting acceptance</small>
+                </div>
+            </div>
+
+            <div class="system-section">
+                <div class="section-heading">
+                    <div>
+                        <h3>Administrator Accounts</h3>
+                        <p>View and manage back-office users.</p>
+                    </div>
+                    <span class="count-label">8 Accounts</span>
+                </div>
+
+                <div class="system-filters">
+                    <input type="search" placeholder="Search administrator...">
+                    <select>
+                        <option>All Roles</option>
+                        <option>Super Admin</option>
+                        <option>Moderator / Referencer</option>
+                        <option>Commercial Manager</option>
+                    </select>
+                    <select>
+                        <option>All Status</option>
+                        <option>Active</option>
+                        <option>Inactive</option>
+                        <option>Invited</option>
+                    </select>
+                </div>
+
+                <div class="table-container">
+                    <table class="system-table">
+                        <thead>
+                            <tr>
+                                <th>Administrator</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Last Login</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-label="Administrator"><strong>Oscar</strong></td>
+                                <td data-label="Email">admin@proxiservice.cm</td>
+                                <td data-label="Role"><span class="role-badge super">Super Admin</span></td>
+                                <td data-label="Last Login">Today, 09:30</td>
+                                <td data-label="Status"><span class="status active">Active</span></td>
+                                <td data-label="Action"><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Administrator"><strong>Jean Paul</strong></td>
+                                <td data-label="Email">jean@proxiservice.cm</td>
+                                <td data-label="Role"><span class="role-badge moderator">Moderator</span></td>
+                                <td data-label="Last Login">Today, 08:15</td>
+                                <td data-label="Status"><span class="status active">Active</span></td>
+                                <td data-label="Action"><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Administrator"><strong>Sarah</strong></td>
+                                <td data-label="Email">sarah@proxiservice.cm</td>
+                                <td data-label="Role"><span class="role-badge commercial">Commercial Manager</span></td>
+                                <td data-label="Last Login">Yesterday</td>
+                                <td data-label="Status"><span class="status active">Active</span></td>
+                                <td data-label="Action"><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Administrator"><strong>Michael</strong></td>
+                                <td data-label="Email">michael@proxiservice.cm</td>
+                                <td data-label="Role"><span class="role-badge moderator">Moderator</span></td>
+                                <td data-label="Last Login">18 Dec 2026</td>
+                                <td data-label="Status"><span class="status inactive">Inactive</span></td>
+                                <td data-label="Action"><button class="table-action">Manage</button></td>
+                            </tr>
+                            <tr>
+                                <td data-label="Administrator"><strong>Daniel</strong></td>
+                                <td data-label="Email">daniel@proxiservice.cm</td>
+                                <td data-label="Role"><span class="role-badge commercial">Commercial Manager</span></td>
+                                <td data-label="Last Login">Not logged in</td>
+                                <td data-label="Status"><span class="status pending">Invited</span></td>
+                                <td data-label="Action"><button class="table-action">Manage</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="system-section">
+                <div class="section-heading">
+                    <div>
+                        <h3>Roles & Permissions</h3>
+                        <p>Overview of access levels for each administrator role.</p>
+                    </div>
+                </div>
+
+                <div class="roles-grid">
+                    <div class="role-card">
+                        <span class="role-badge super">Super Admin</span>
+                        <h3>Full Platform Access</h3>
+                        <p>Manages all platform modules, staff accounts and system settings.</p>
+                        <strong>Permissions</strong>
+                        <ul>
+                            <li>Manage administrators</li>
+                            <li>Manage providers and registrations</li>
+                            <li>Manage subscriptions and advertising</li>
+                            <li>Access reports and audit logs</li>
+                        </ul>
+                    </div>
+
+                    <div class="role-card">
+                        <span class="role-badge moderator">Moderator / Referencer</span>
+                        <h3>Content & Provider Management</h3>
+                        <p>Handles provider verification, reviews and customer reports.</p>
+                        <strong>Permissions</strong>
+                        <ul>
+                            <li>Verify provider registrations</li>
+                            <li>Moderate reviews</li>
+                            <li>Handle customer reports</li>
+                            <li>Review modification requests</li>
+                        </ul>
+                    </div>
+
+                    <div class="role-card">
+                        <span class="role-badge commercial">Commercial Manager</span>
+                        <h3>Business Management</h3>
+                        <p>Handles provider subscriptions and advertising activities.</p>
+                        <strong>Permissions</strong>
+                        <ul>
+                            <li>Manage subscription records</li>
+                            <li>Track manual payments</li>
+                            <li>Manage advertising campaigns</li>
+                            <li>View commercial statistics</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+</div>
+</body>
+</html>

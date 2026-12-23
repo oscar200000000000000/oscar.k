@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories | ProxiService</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="categories.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div>
+                <h2>ProxiService</h2>
+                <small>ADMINISTRATION</small>
+            </div>
+        </div>
+
+        <div class="menu-label">MENU</div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html" >▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+
+        <div class="menu-label">BUSINESS</div>
+
+        <nav>
+            <a href="subscriptions.html">◇ Subscriptions</a>
+            <a href="advertising.html">▣ Advertising</a>
+        </nav>
+
+        <div class="menu-label">SYSTEM</div>
+
+        <nav>
+            <a href="admins.html">♙ Admins & Roles</a>
+            <a href="modifications.html">✎ Modifications</a>
+            <a href="audit.html">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div>
+                <strong>Administrator</strong>
+                <small>Super Admin</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div>
+                <h2>Categories Management</h2>
+                <p>Organize and manage service categories on ProxiService.</p>
+            </div>
+
+            <div class="top-actions">
+                <span class="notification">♧</span>
+
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div>
+                        <strong>Oscar</strong>
+                        <small>Super Admin</small>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- PAGE HEADING -->
+        <section class="category-heading">
+            <div>
+                <h1>Service Categories</h1>
+                <p>Manage the services customers can discover on the platform.</p>
+            </div>
+
+            <button class="add-category-btn" type="button">
+                + Add New Category
+            </button>
+        </section>
+
+
+        <!-- STATISTICS -->
+        <section class="category-stats">
+
+            <div class="category-stat">
+                <div class="category-stat-icon purple">▤</div>
+                <div>
+                    <p>Total Categories</p>
+                    <h2>12</h2>
+                    <small>All service categories</small>
+                </div>
+            </div>
+
+            <div class="category-stat">
+                <div class="category-stat-icon green">✓</div>
+                <div>
+                    <p>Active Categories</p>
+                    <h2>10</h2>
+                    <small>Visible to customers</small>
+                </div>
+            </div>
+
+            <div class="category-stat">
+                <div class="category-stat-icon orange">♙</div>
+                <div>
+                    <p>Subcategories</p>
+                    <h2>32</h2>
+                    <small>Services organized</small>
+                </div>
+            </div>
+
+            <div class="category-stat">
+                <div class="category-stat-icon blue">▣</div>
+                <div>
+                    <p>Assigned Providers</p>
+                    <h2>248</h2>
+                    <small>Across all categories</small>
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- CATEGORY LIST -->
+        <section class="category-panel">
+
+            <div class="category-panel-heading">
+                <div>
+                    <h3>All Categories</h3>
+                    <p>Manage your service categories and subcategories.</p>
+                </div>
+
+                <span class="category-count">12 Categories</span>
+            </div>
+
+
+            <!-- SEARCH AND FILTER -->
+            <div class="category-toolbar">
+
+                <input
+                    type="search"
+                    placeholder="Search categories..."
+                >
+
+                <select>
+                    <option value="">All Status</option>
+                    <option>Active</option>
+                    <option>Inactive</option>
+                </select>
+
+                <select>
+                    <option value="">Sort by</option>
+                    <option>Name</option>
+                    <option>Most Providers</option>
+                    <option>Newest</option>
+                </select>
+
+            </div>
+
+
+            <!-- TABLE -->
+            <div class="category-table-container">
+
+                <table class="category-table">
+
+                    <thead>
+                        <tr>
+                            <th>Category</th>
+                            <th>Description</th>
+                            <th>Subcategories</th>
+                            <th>Providers</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon plumbing">🔧</div>
+                                    <strong>Plumbing</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">Water and pipe repair services</td>
+                            <td data-label="Subcategories">4</td>
+                            <td data-label="Providers"><strong>38</strong></td>
+                            <td data-label="Status"><span class="category-status active-status">Active</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon cleaning">🧹</div>
+                                    <strong>Cleaning</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">Home and office cleaning</td>
+                            <td data-label="Subcategories">3</td>
+                            <td data-label="Providers"><strong>32</strong></td>
+                            <td data-label="Status"><span class="category-status active-status">Active</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon electrical">⚡</div>
+                                    <strong>Electrical</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">Electrical installation and repairs</td>
+                            <td data-label="Subcategories">4</td>
+                            <td data-label="Providers"><strong>27</strong></td>
+                            <td data-label="Status"><span class="category-status active-status">Active</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon beauty">💄</div>
+                                    <strong>Beauty</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">Beauty, hair and makeup services</td>
+                            <td data-label="Subcategories">5</td>
+                            <td data-label="Providers"><strong>41</strong></td>
+                            <td data-label="Status"><span class="category-status active-status">Active</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon repairs">🛠️</div>
+                                    <strong>Repairs</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">General maintenance and repairs</td>
+                            <td data-label="Subcategories">4</td>
+                            <td data-label="Providers"><strong>25</strong></td>
+                            <td data-label="Status"><span class="category-status active-status">Active</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon automotive">🚗</div>
+                                    <strong>Auto & Moto</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">Vehicle maintenance and repairs</td>
+                            <td data-label="Subcategories">3</td>
+                            <td data-label="Providers"><strong>19</strong></td>
+                            <td data-label="Status"><span class="category-status active-status">Active</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon gardening">🌱</div>
+                                    <strong>Gardening</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">Garden care and landscaping</td>
+                            <td data-label="Subcategories">2</td>
+                            <td data-label="Providers"><strong>14</strong></td>
+                            <td data-label="Status"><span class="category-status active-status">Active</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                        <tr>
+                            <td data-label="Category">
+                                <div class="category-name">
+                                    <div class="category-icon inactive-icon">📦</div>
+                                    <strong>Moving Services</strong>
+                                </div>
+                            </td>
+                            <td data-label="Description">Moving and delivery assistance</td>
+                            <td data-label="Subcategories">2</td>
+                            <td data-label="Providers"><strong>0</strong></td>
+                            <td data-label="Status"><span class="category-status inactive-status">Inactive</span></td>
+                            <td data-label="Action"><button class="edit-category" type="button">Edit</button></td>
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+
+            <!-- PAGINATION -->
+            <div class="category-pagination">
+                <p>Showing 1–8 of 12 categories</p>
+
+                <div>
+                    <button type="button">Previous</button>
+                    <button class="current-page" type="button">1</button>
+                    <button type="button">2</button>
+                    <button type="button">Next</button>
+                </div>
+            </div>
+
+        </section>
+
+
+        <footer class="category-footer">
+            © 2026 ProxiService. All rights reserved.
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

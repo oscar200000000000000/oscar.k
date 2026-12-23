@@ -1,0 +1,362 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Providers Management | ProxiService</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div>
+                <h2>ProxiService</h2>
+                <small>ADMINISTRATION</small>
+            </div>
+        </div>
+
+        <div class="menu-label">MENU</div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html" >▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+
+        <div class="menu-label">BUSINESS</div>
+
+        <nav>
+            <a href="subscriptions.html">◇ Subscriptions</a>
+            <a href="advertising.html">▣ Advertising</a>
+        </nav>
+
+        <div class="menu-label">SYSTEM</div>
+
+        <nav>
+            <a href="admins.html">♙ Admins & Roles</a>
+            <a href="modifications.html">✎ Modifications</a>
+            <a href="audit.html">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div>
+                <strong>Administrator</strong>
+                <small>Super Admin</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+            <div>
+                <h2>Providers Management</h2>
+                <p>Manage and monitor all registered service providers.</p>
+            </div>
+
+            <div class="top-actions">
+                <span class="notification">♧</span>
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div>
+                        <strong>Oscar</strong>
+                        <small>Super Admin</small>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+
+        <!-- PAGE HEADER -->
+        <section class="providers-page">
+
+            <div class="providers-heading">
+                <div>
+                    <h1>All Providers</h1>
+                    <p>Manage provider profiles across ProxiService.</p>
+                </div>
+
+                <a href="registrations.html" class="add-provider-btn">
+                    + New Registration
+                </a>
+            </div>
+
+
+            <!-- PROVIDER STATISTICS -->
+            <div class="provider-stats">
+
+                <div class="provider-stat-card">
+                    <span>Total Providers</span>
+                    <h2>248</h2>
+                    <small>All registered profiles</small>
+                </div>
+
+                <div class="provider-stat-card">
+                    <span>Validated</span>
+                    <h2>210</h2>
+                    <small class="green-text">Public profiles</small>
+                </div>
+
+                <div class="provider-stat-card">
+                    <span>Pending</span>
+                    <h2>18</h2>
+                    <small class="orange-text">Awaiting validation</small>
+                </div>
+
+                <div class="provider-stat-card">
+                    <span>Suspended</span>
+                    <h2>20</h2>
+                    <small class="red-text">Hidden profiles</small>
+                </div>
+
+            </div>
+
+
+            <!-- FILTER SECTION -->
+            <div class="provider-toolbar">
+
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        placeholder="Search provider name or phone..."
+                    >
+                </div>
+
+                <select aria-label="Filter by category">
+                    <option value="">All Categories</option>
+                    <option>Building & Renovation</option>
+                    <option>Beauty & Wellness</option>
+                    <option>Auto & Moto</option>
+                    <option>Electronics & IT</option>
+                    <option>Home & Cleaning</option>
+                    <option>Transport & Delivery</option>
+                </select>
+
+                <select aria-label="Filter by neighbourhood">
+                    <option value="">All Neighbourhoods</option>
+                    <option>Akwa</option>
+                    <option>Bonapriso</option>
+                    <option>Bonamoussadi</option>
+                    <option>Makepe</option>
+                    <option>Deido</option>
+                    <option>Ndokotti</option>
+                </select>
+
+                <select aria-label="Filter by status">
+                    <option value="">All Statuses</option>
+                    <option>Validated</option>
+                    <option>Pending</option>
+                    <option>Suspended</option>
+                    <option>Archived</option>
+                </select>
+
+            </div>
+
+
+            <!-- PROVIDER TABLE -->
+            <div class="providers-panel">
+
+                <div class="providers-panel-header">
+                    <div>
+                        <h3>Provider Directory</h3>
+                        <p>All provider records and their current status.</p>
+                    </div>
+
+                    <button class="export-btn" type="button">
+                        ↓ Export
+                    </button>
+                </div>
+
+
+                <div class="providers-table-wrapper">
+
+                    <table class="providers-table">
+
+                        <thead>
+                            <tr>
+                                <th>PROVIDER</th>
+                                <th>CATEGORY</th>
+                                <th>PHONE</th>
+                                <th>LOCATION</th>
+                                <th>PLAN</th>
+                                <th>STATUS</th>
+                                <th>ACTION</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td>
+                                    <div class="provider-identity">
+                                        <div class="provider-avatar avatar-green">OP</div>
+                                        <div>
+                                            <strong>Oscar Plumbing</strong>
+                                            <small>PRV-001</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Plumbing</td>
+                                <td>+237 690 000 001</td>
+                                <td>Bonamoussadi</td>
+                                <td><span class="plan premium">Premium</span></td>
+                                <td><span class="status approved">Validated</span></td>
+                                <td><a href="#provider-001" class="view-btn">View</a></td>
+                            </tr>
+
+
+                            <tr>
+                                <td>
+                                    <div class="provider-identity">
+                                        <div class="provider-avatar avatar-blue">PC</div>
+                                        <div>
+                                            <strong>Perfect Cleaning</strong>
+                                            <small>PRV-002</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Cleaning</td>
+                                <td>+237 690 000 002</td>
+                                <td>Akwa</td>
+                                <td><span class="plan standard">Standard</span></td>
+                                <td><span class="status approved">Validated</span></td>
+                                <td><a href="#provider-002" class="view-btn">View</a></td>
+                            </tr>
+
+
+                            <tr>
+                                <td>
+                                    <div class="provider-identity">
+                                        <div class="provider-avatar avatar-purple">SE</div>
+                                        <div>
+                                            <strong>Smart Electric</strong>
+                                            <small>PRV-003</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Electrical</td>
+                                <td>+237 690 000 003</td>
+                                <td>Makepe</td>
+                                <td><span class="plan business">Business</span></td>
+                                <td><span class="status approved">Validated</span></td>
+                                <td><a href="#provider-003" class="view-btn">View</a></td>
+                            </tr>
+
+
+                            <tr>
+                                <td>
+                                    <div class="provider-identity">
+                                        <div class="provider-avatar avatar-orange">QR</div>
+                                        <div>
+                                            <strong>Quick Repairs</strong>
+                                            <small>PRV-004</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Repairs</td>
+                                <td>+237 690 000 004</td>
+                                <td>Deido</td>
+                                <td><span class="plan standard">Standard</span></td>
+                                <td><span class="status suspended">Suspended</span></td>
+                                <td><a href="#provider-004" class="view-btn">View</a></td>
+                            </tr>
+
+
+                            <tr>
+                                <td>
+                                    <div class="provider-identity">
+                                        <div class="provider-avatar avatar-pink">BM</div>
+                                        <div>
+                                            <strong>Beauty Makeup Studio</strong>
+                                            <small>PRV-005</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Beauty</td>
+                                <td>+237 690 000 005</td>
+                                <td>Bonapriso</td>
+                                <td><span class="plan premium">Premium</span></td>
+                                <td><span class="status pending">Pending</span></td>
+                                <td><a href="#provider-005" class="view-btn">View</a></td>
+                            </tr>
+
+
+                            <tr>
+                                <td>
+                                    <div class="provider-identity">
+                                        <div class="provider-avatar avatar-yellow">AT</div>
+                                        <div>
+                                            <strong>Auto Tech Cameroon</strong>
+                                            <small>PRV-006</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td>Auto & Moto</td>
+                                <td>+237 690 000 006</td>
+                                <td>Ndokotti</td>
+                                <td><span class="plan standard">Standard</span></td>
+                                <td><span class="status approved">Validated</span></td>
+                                <td><a href="#provider-006" class="view-btn">View</a></td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- PAGINATION -->
+                <div class="providers-pagination">
+                    <span>Showing 1–6 of 248 providers</span>
+
+                    <div class="pagination-buttons">
+                        <button type="button">Previous</button>
+                        <button type="button" class="current-page">1</button>
+                        <button type="button">2</button>
+                        <button type="button">3</button>
+                        <button type="button">Next</button>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <footer>
+            <p>© 2026 ProxiService. All rights reserved.</p>
+            <p>Providers Management · Version 1.0</p>
+        </footer>
+
+    </main>
+
+</div>
+
+</body>
+</html>

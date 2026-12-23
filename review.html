@@ -1,0 +1,481 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reviews Management | ProxiService</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="reviews.css">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- SIDEBAR -->
+    <aside class="sidebar">
+
+        <div class="logo">
+            <span class="logo-icon">P</span>
+            <div>
+                <h2>ProxiService</h2>
+                <small>ADMINISTRATION</small>
+            </div>
+        </div>
+
+        <div class="menu-label">MENU</div>
+
+        <nav>
+            <a href="index.html">▦ Dashboard</a>
+            <a href="providers.html">♙ Providers</a>
+            <a href="registrations.html">✚ Registrations</a>
+            <a href="categories.html">▤ Categories</a>
+            <a href="locations.html">⌖ Locations</a>
+            <a href="reviews.html" class="active">☆ Reviews</a>
+            <a href="reports.html">⚑ Reports</a>
+        </nav>
+
+        <div class="menu-label">BUSINESS</div>
+
+        <nav>
+            <a href="subscriptions.html">◇ Subscriptions</a>
+            <a href="advertising.html">▣ Advertising</a>
+        </nav>
+
+        <div class="menu-label">SYSTEM</div>
+
+        <nav>
+            <a href="admins.html">♙ Admins & Roles</a>
+            <a href="modifications.html">✎ Modifications</a>
+            <a href="audit.html">◷ Audit Logs</a>
+            <a href="notifications.html">♧ Notifications</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <div class="admin-avatar">OS</div>
+            <div>
+                <strong>Administrator</strong>
+                <small>Super Admin</small>
+            </div>
+        </div>
+
+    </aside>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- TOPBAR -->
+        <header class="topbar">
+
+            <div>
+                <h2>Reviews Management</h2>
+                <p>Monitor customer feedback and manage provider reviews.</p>
+            </div>
+
+            <div class="top-actions">
+                <span class="notification">♧</span>
+
+                <div class="profile">
+                    <div class="admin-avatar">OS</div>
+                    <div>
+                        <strong>Oscar</strong>
+                        <small>Super Admin</small>
+                    </div>
+                </div>
+            </div>
+
+        </header>
+
+
+        <!-- PAGE CONTENT -->
+        <section class="reviews-page">
+
+            <div class="page-heading">
+                <div>
+                    <h1>Customer Reviews</h1>
+                    <p>Review customer experiences and moderate feedback.</p>
+                </div>
+
+                <button class="export-btn">↓ Export Reviews</button>
+            </div>
+
+
+            <!-- STATISTICS -->
+            <div class="review-stats">
+
+                <div class="review-stat-card">
+                    <div class="stat-icon purple">☆</div>
+                    <div>
+                        <p>Total Reviews</p>
+                        <h2>1,284</h2>
+                        <small>All customer feedback</small>
+                    </div>
+                </div>
+
+                <div class="review-stat-card">
+                    <div class="stat-icon green">✓</div>
+                    <div>
+                        <p>Published Reviews</p>
+                        <h2>1,190</h2>
+                        <small>Visible to visitors</small>
+                    </div>
+                </div>
+
+                <div class="review-stat-card">
+                    <div class="stat-icon orange">◷</div>
+                    <div>
+                        <p>Pending Reviews</p>
+                        <h2>64</h2>
+                        <small>Waiting for moderation</small>
+                    </div>
+                </div>
+
+                <div class="review-stat-card">
+                    <div class="stat-icon red">⚑</div>
+                    <div>
+                        <p>Reported Reviews</p>
+                        <h2>30</h2>
+                        <small>Need admin attention</small>
+                    </div>
+                </div>
+
+            </div>
+
+
+            <!-- RATING OVERVIEW -->
+            <div class="rating-overview">
+
+                <div class="rating-main">
+                    <h3>Overall Rating</h3>
+
+                    <div class="rating-number">4.6 <span>/ 5</span></div>
+
+                    <div class="stars">★★★★★</div>
+
+                    <p>Based on 1,284 customer reviews</p>
+                </div>
+
+                <div class="rating-breakdown">
+
+                    <div class="rating-row">
+                        <span>5 Stars</span>
+                        <div class="rating-track">
+                            <div class="rating-fill" style="width:75%"></div>
+                        </div>
+                        <span>75%</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>4 Stars</span>
+                        <div class="rating-track">
+                            <div class="rating-fill" style="width:15%"></div>
+                        </div>
+                        <span>15%</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>3 Stars</span>
+                        <div class="rating-track">
+                            <div class="rating-fill" style="width:6%"></div>
+                        </div>
+                        <span>6%</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>2 Stars</span>
+                        <div class="rating-track">
+                            <div class="rating-fill" style="width:3%"></div>
+                        </div>
+                        <span>3%</span>
+                    </div>
+
+                    <div class="rating-row">
+                        <span>1 Star</span>
+                        <div class="rating-track">
+                            <div class="rating-fill" style="width:1%"></div>
+                        </div>
+                        <span>1%</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- FILTERS -->
+            <div class="reviews-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>All Reviews</h3>
+                        <p>View and moderate customer feedback.</p>
+                    </div>
+
+                    <span class="total-label">1,284 reviews</span>
+                </div>
+
+
+                <div class="review-filters">
+
+                    <input
+                        type="search"
+                        placeholder="Search customer or provider..."
+                    >
+
+                    <select>
+                        <option>All Ratings</option>
+                        <option>5 Stars</option>
+                        <option>4 Stars</option>
+                        <option>3 Stars</option>
+                        <option>2 Stars</option>
+                        <option>1 Star</option>
+                    </select>
+
+                    <select>
+                        <option>All Status</option>
+                        <option>Published</option>
+                        <option>Pending</option>
+                        <option>Reported</option>
+                        <option>Hidden</option>
+                    </select>
+
+                    <select>
+                        <option>All Categories</option>
+                        <option>Plumbing</option>
+                        <option>Cleaning</option>
+                        <option>Electrical</option>
+                        <option>Beauty</option>
+                        <option>Repairs</option>
+                    </select>
+
+                </div>
+
+
+                <!-- REVIEWS TABLE -->
+                <div class="table-container">
+
+                    <table class="reviews-table">
+
+                        <thead>
+                            <tr>
+                                <th>Customer</th>
+                                <th>Provider</th>
+                                <th>Rating</th>
+                                <th>Review</th>
+                                <th>Date</th>
+                                <th>Status</th>
+                                <th>Action</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+
+                            <tr>
+                                <td data-label="Customer">
+                                    <div class="customer-info">
+                                        <div class="customer-avatar">JD</div>
+                                        <div>
+                                            <strong>John Doe</strong>
+                                            <small>Customer #001</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td data-label="Provider">Oscar Plumbing</td>
+
+                                <td data-label="Rating">
+                                    <span class="table-stars">★★★★★</span>
+                                </td>
+
+                                <td data-label="Review">
+                                    <span class="review-text">
+                                        Excellent service. Very professional!
+                                    </span>
+                                </td>
+
+                                <td data-label="Date">22 Dec 2026</td>
+
+                                <td data-label="Status">
+                                    <span class="status published">Published</span>
+                                </td>
+
+                                <td data-label="Action">
+                                    <button class="action-btn">View</button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td data-label="Customer">
+                                    <div class="customer-info">
+                                        <div class="customer-avatar avatar-blue">SM</div>
+                                        <div>
+                                            <strong>Sarah M.</strong>
+                                            <small>Customer #002</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td data-label="Provider">Perfect Cleaning</td>
+
+                                <td data-label="Rating">
+                                    <span class="table-stars">★★★★☆</span>
+                                </td>
+
+                                <td data-label="Review">
+                                    <span class="review-text">
+                                        Good work, but arrived a little late.
+                                    </span>
+                                </td>
+
+                                <td data-label="Date">21 Dec 2026</td>
+
+                                <td data-label="Status">
+                                    <span class="status pending">Pending</span>
+                                </td>
+
+                                <td data-label="Action">
+                                    <button class="action-btn">View</button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td data-label="Customer">
+                                    <div class="customer-info">
+                                        <div class="customer-avatar avatar-orange">PK</div>
+                                        <div>
+                                            <strong>Paul K.</strong>
+                                            <small>Customer #003</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td data-label="Provider">Smart Electric</td>
+
+                                <td data-label="Rating">
+                                    <span class="table-stars">★★☆☆☆</span>
+                                </td>
+
+                                <td data-label="Review">
+                                    <span class="review-text">
+                                        I was not satisfied with the service.
+                                    </span>
+                                </td>
+
+                                <td data-label="Date">20 Dec 2026</td>
+
+                                <td data-label="Status">
+                                    <span class="status reported">Reported</span>
+                                </td>
+
+                                <td data-label="Action">
+                                    <button class="action-btn">View</button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td data-label="Customer">
+                                    <div class="customer-info">
+                                        <div class="customer-avatar avatar-purple">AN</div>
+                                        <div>
+                                            <strong>Alice N.</strong>
+                                            <small>Customer #004</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td data-label="Provider">Beauty Makeup Studio</td>
+
+                                <td data-label="Rating">
+                                    <span class="table-stars">★★★★★</span>
+                                </td>
+
+                                <td data-label="Review">
+                                    <span class="review-text">
+                                        Amazing experience. Highly recommended!
+                                    </span>
+                                </td>
+
+                                <td data-label="Date">19 Dec 2026</td>
+
+                                <td data-label="Status">
+                                    <span class="status published">Published</span>
+                                </td>
+
+                                <td data-label="Action">
+                                    <button class="action-btn">View</button>
+                                </td>
+                            </tr>
+
+
+                            <tr>
+                                <td data-label="Customer">
+                                    <div class="customer-info">
+                                        <div class="customer-avatar avatar-blue">MT</div>
+                                        <div>
+                                            <strong>Michael T.</strong>
+                                            <small>Customer #005</small>
+                                        </div>
+                                    </div>
+                                </td>
+
+                                <td data-label="Provider">Quick Repairs</td>
+
+                                <td data-label="Rating">
+                                    <span class="table-stars">★★★☆☆</span>
+                                </td>
+
+                                <td data-label="Review">
+                                    <span class="review-text">
+                                        Average service. There is room for improvement.
+                                    </span>
+                                </td>
+
+                                <td data-label="Date">18 Dec 2026</td>
+
+                                <td data-label="Status">
+                                    <span class="status hidden">Hidden</span>
+                                </td>
+
+                                <td data-label="Action">
+                                    <button class="action-btn">View</button>
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+
+                <!-- PAGINATION -->
+                <div class="pagination">
+
+                    <p>Showing 1–5 of 1,284 reviews</p>
+
+                    <div class="pagination-buttons">
+                        <button disabled>Previous</button>
+                        <button class="current-page">1</button>
+                        <button>2</button>
+                        <button>3</button>
+                        <button>Next</button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+</body>
+</html>
